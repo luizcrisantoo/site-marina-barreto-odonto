@@ -1,0 +1,9 @@
+/* Paleta da Marina: rosé das artes do Instagram */
+:root {
+  --brand: #8c3f52; --brand-strong: #763545; --brand-deep: #5c2a36; --gold: #f6e6e8; --accent: #c095a0; --wine: #271217; --wine-deep: #1c0d10;
+  --bg-1: #fdfafb; --bg-2: #fbf4f5; --bg-3: #f8ebed; --bg-4: #763545; --bg-5: #682f3d; --bg-6: #5c2a36; --bg-7: #462029;
+  --text: #2b2022; --text-muted: #635054; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9eeef; --line: #faf2f4;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
